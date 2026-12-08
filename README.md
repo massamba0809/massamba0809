@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/banner.svg" alt="Massamba Fall Sène — AI Engineer in Progress, Software Engineer, NLP and LLM" width="100%" />
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/banner.svg" alt="Massamba Fall Sène — AI Engineer in Progress, Software Engineer, NLP and LLM" width="100%" />
 
 *Building intelligent systems. Exploring AI. Engineering the future from Senegal.*
 

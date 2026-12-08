@@ -1,126 +1,98 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=230&section=header&text=Massamba%20Fall%20Sène&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Backend%20Developer%20%7C%20AI%20Engineer%20in%20Progress&descAlignY=55&descSize=17&animation=fadeIn" />
-
-### Backend Developer | AI Engineer in Progress | Software Builder
-
-Building scalable applications with **Java, Spring Boot** and exploring **Artificial Intelligence Engineering**.
-
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&pause=1000&color=635147&center=true&vCenter=true&width=700&lines=Java+%7C+Spring+Boot+Developer;Artificial+Intelligence+Student;Linux+%26+DevOps+Enthusiast;Building+Intelligent+Applications;Always+Learning+New+Technologies" />
-
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/banner.svg" alt="Massamba Fall Sène — AI Engineer in Progress, Software Engineer, NLP and LLM" width="100%" />
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=E8D5B7&center=true&vCenter=true&width=760&height=44&lines=AI+Engineer+in+Progress;Software+Engineer+%E2%80%94+Java+%26+Spring+Boot;Machine+Learning+%26+Deep+Learning;NLP+%26+LLM+%E2%80%94+AI+Agents;AI+for+African+languages+%E2%80%94+Wolof">
+  <img alt="Rotating focus areas" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=49362B&center=true&vCenter=true&width=760&height=44&lines=AI+Engineer+in+Progress;Software+Engineer+%E2%80%94+Java+%26+Spring+Boot;Machine+Learning+%26+Deep+Learning;NLP+%26+LLM+%E2%80%94+AI+Agents;AI+for+African+languages+%E2%80%94+Wolof">
+</picture>
+ 
+*Building intelligent systems. Exploring AI. Engineering the future from Senegal.*
+ 
+<a href="https://massamba-fall.vercel.app"><img src="https://img.shields.io/badge/Portfolio-massamba--fall.vercel.app-00853F?style=for-the-badge&logo=vercel&logoColor=E8D5B7" alt="Portfolio" /></a>
+<a href="mailto:massamba0809@gmail.com"><img src="https://img.shields.io/badge/Email-massamba0809@gmail.com-B87536?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<!-- LinkedIn : ajouter ici uniquement une URL vérifiée, par exemple :
+<a href="https://www.linkedin.com/in/VOTRE-IDENTIFIANT"><img src="https://img.shields.io/badge/LinkedIn-Massamba%20Fall%20S%C3%A8ne-49362B?style=for-the-badge&logo=linkedin&logoColor=E8D5B7" alt="LinkedIn" /></a>
+-->
+ 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
-## About Me
-
-I am a Software Developer from Senegal, passionate about backend engineering and artificial intelligence.
-
-My journey started with Java backend development, where I built REST APIs and business applications. I am currently expanding my expertise toward AI Engineering by combining software engineering, data science and machine learning.
-
-- Computer Science Graduate
-- Backend Developer specialized in Java and Spring Boot
-- Artificial Intelligence Student at Sonatel Academy
-- Interested in Software Architecture, AI Engineering and DevOps
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/divider.svg" width="100%" alt="" />
+ 
+## About
+ 
+I'm a full-stack developer, graduated in Web Application Development & Administration from **Université Alioune Diop de Bambey**, and I'm now training in Artificial Intelligence at **Sonatel Academy / Orange Digital Center** (AI Engineering and Big Data track).
+ 
+I started on the backend with **Java and Spring Boot**, and I'm progressively moving toward **Machine Learning, Deep Learning, NLP and LLMs**. I enjoy intelligent systems, clean software architecture, and I'm increasingly drawn to AI research.
+ 
+What I care about most: building AI that works for **African languages**, starting with **Wolof** and other low-resource languages.
+ 
+> **From Senegal, building intelligent systems for the world.**
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/divider.svg" width="100%" alt="" />
+ 
+## Current Focus — My AI Journey
+ 
+I'm in training, and I'm building my expertise step by step. The path I'm following:
+ 
+| Track | What I'm working on |
+| :-- | :-- |
+| **Foundations** | Machine Learning Engineering · Deep Learning from Scratch |
+| **Language AI** | Natural Language Processing · Transformers Architecture · Large Language Models |
+| **Systems & Impact** | AI Agents and Agentic Systems · AI System Design · Low-Resource Languages AI |
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/divider.svg" width="100%" alt="" />
+ 
 ## Technical Skills
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,python,react,angular,nextjs,postgres,mysql,docker,linux,git,github,aws&perline=7" />
-
-</div>
-
-### Backend
-Java · Spring Boot · Spring Security · Hibernate · JPA · REST APIs
-
-### Frontend
-React · Angular · Next.js · Tailwind CSS
-
-### Databases
-PostgreSQL · MySQL · SQLite
-
-### Artificial Intelligence
-Python · NumPy · Pandas · Matplotlib · Machine Learning
-
-### DevOps & Tools
-Linux · Git · Docker · Docker Compose · GitHub Actions
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
+ 
+| Domain | Focus | Technologies |
+| :-- | :-- | :-- |
+| **Software Engineering** | Foundation | <img src="https://skillicons.dev/icons?i=java,spring,python" alt="Java, Spring Boot, Python" /><br>Spring Security · REST APIs |
+| **AI & Data** | Core practice | <img src="https://skillicons.dev/icons?i=python,numpy,pandas,matplotlib" alt="Python, NumPy, Pandas, Matplotlib" /><br>Machine Learning · Deep Learning |
+| **NLP & LLM** | Active learning | Natural Language Processing · Transformers · Large Language Models · Embeddings · Fine-tuning |
+| **Frontend** | Supporting stack | <img src="https://skillicons.dev/icons?i=react,angular,nextjs" alt="React, Angular, Next.js" /> |
+| **Databases** | Supporting stack | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL, SQLite" /> |
+| **DevOps & Infrastructure** | Supporting stack | <img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions,aws" alt="Linux, Docker, Git, GitHub Actions, AWS" /> |
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/divider.svg" width="100%" alt="" />
+ 
 ## Featured Projects
-
-### Talent IA
-AI-powered CV generator helping candidates adapt their resumes using artificial intelligence.
-**Technologies:** Spring Boot · React · PostgreSQL · AI APIs
-
-### Bakery Management SaaS
-A business management platform designed for bakery operations.
-**Features:** Sales · Inventory · Customers · Dashboard
-**Technologies:** Spring Boot · React · PostgreSQL · Docker
-
-### ERP Fullstack
-Business management application demonstrating fullstack development skills.
-**Technologies:** Java · Spring Boot · Frontend Technologies
-
-### Linux & AI Projects
-Learning projects focused on Linux administration, automation and AI environments.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
-## Currently Learning
-
-```
-Artificial Intelligence
-Machine Learning
-Deep Learning
-Data Science
-Kubernetes
-Cloud Computing
-System Design
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
-## GitHub Stats
-
+ 
+| | |
+| :-- | :-- |
+| **[Research Agent](https://github.com/massamba0809/research-agent)**<br>Autonomous research agent written in pure Python, without any framework. It plans, searches the web, keeps the useful passages and writes a sourced Markdown report.<br>`Python` `DeepSeek` `Tavily` `PostgreSQL` | **[Sama Kër Immobilier](https://github.com/massamba0809/sama-ker-immobilier)**<br>AI agent for rental requests: reads Gmail, queries a property catalogue through an MCP server, checks advisors' calendars and drafts replies validated by a human before sending. Team project, I built the agent.<br>`LangGraph` `MCP` `Gmail` `Google Calendar` |
+| **[Labour Code RAG Assistant](https://github.com/massamba0809/p1ia_groupe-2_llm-projet)**<br>Assistant answering questions on the Senegalese Labour Code (law n° 97-17), citing the passages used, with a measured evaluation of answer quality. Team project, I was tech lead on the generation pipeline and integration.<br>`RAG` `e5-small` `ChromaDB` | **Talent IA**<br>Intelligent platform that generates CVs and cover letters.<br>Repository: _to be added_ |
+| **Bakery Management SaaS**<br>Business management solution for bakeries: sales, stock, customers and daily operations.<br>Repository: _to be added_ | **LinguaMind**<br>Intelligent teaching assistant project for learning English.<br>Repository: _to be added_ |
+ 
+<!-- TODO : remplacer chaque « Repository: _to be added_ » par [Repository](URL) une fois le dépôt public et vérifié -->
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/divider.svg" width="100%" alt="" />
+ 
+## GitHub Activity
+ 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=massamba0809&show_icons=true&theme=radical&hide_border=true" />
-<img height="170" src="https://streak-stats.demolab.com/?user=massamba0809&theme=radical&hide_border=true" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=massamba0809&theme=react-dark&hide_border=true" width="90%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=massamba0809&theme=radical&no-frame=true&row=1&column=6&margin-w=8" />
-
+ 
+<img src="https://github-readme-stats.vercel.app/api?username=massamba0809&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=171717&title_color=E8D5B7&text_color=E8D5B7&icon_color=B87536&border_color=49362B&border_radius=8" alt="GitHub stats" width="49%" />
+<img src="https://streak-stats.demolab.com?user=massamba0809&background=171717&border=49362B&stroke=49362B&ring=B87536&fire=FDEF42&currStreakNum=FDEF42&currStreakLabel=E8D5B7&sideNums=E8D5B7&sideLabels=E8D5B7&dates=B87536&border_radius=8" alt="Contribution streak" width="49%" />
+ 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=massamba0809&bg_color=171717&color=E8D5B7&line=00853F&point=FDEF42&area=true&area_color=00853F&hide_border=true&radius=8" alt="Contribution activity graph" width="100%" />
+ 
+<img src="https://github-profile-trophy.vercel.app/?username=massamba0809&theme=gruvbox&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub trophies" width="100%" />
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/massamba0809/massamba0809/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/massamba0809/massamba0809/output/github-snake.svg" width="100%" />
+</picture>
+ 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
-## 2026 Goals
-
-- Become a stronger AI Software Engineer
-- Build production-ready intelligent applications
-- Improve Cloud and DevOps skills
-- Contribute to Open Source
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=60&section=header&animation=fadeIn" width="100%" />
-
-## Let's Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-massamba--fall.vercel.app-635147?style=flat-square&logo=vercel&logoColor=white)](https://massamba-fall.vercel.app)
-[![Email](https://img.shields.io/badge/Email-massamba0809%40gmail.com-635147?style=flat-square&logo=gmail&logoColor=white)](mailto:massamba0809@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-635147?style=flat-square&logo=linkedin&logoColor=white)](#)
-
+ 
+<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/main/assets/divider.svg" width="100%" alt="" />
+ 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=massamba0809&style=flat-square&color=635147" />
-
-<sub>"Code. Learn. Build. Share."</sub>
-
-<img src="https://raw.githubusercontent.com/massamba0809/massamba0809/output/github-contribution-grid-snake.svg" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=635147&height=100&section=footer" />
-
+ 
+**Let's connect** — [Portfolio](https://massamba-fall.vercel.app) · [massamba0809@gmail.com](mailto:massamba0809@gmail.com)
+ 
+*Jërëjëf for stopping by.*
+ 
 </div>
+ 

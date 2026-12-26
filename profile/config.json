@@ -1,0 +1,59 @@
+{
+  "username": "massamba0809",
+  "name": "MASSAMBA",
+  "fullName": "Massamba Fall Sène",
+  "role": "Software engineer building AI agents and LLM apps",
+  "location": "Dakar, Senegal",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 138, "y": 6, "size": 210 },
+    "outline": [[240,14],[260,18],[275,30],[282,48],[284,75],[282,95],[276,112],[276,136],[300,146],[330,160],[350,172],[350,218],[136,218],[136,166],[165,152],[195,141],[209,136],[209,112],[202,100],[198,80],[202,50],[210,30],[222,18]]
+  },
+  "about": [
+    { "message": "training in AI Engineering and Big Data at Sonatel Academy", "date": "now" },
+    { "message": "built Legal Evidence Graph: cited answers on Senegalese labour law", "date": "Dec 2026" },
+    { "message": "built an autonomous research agent in pure Python, no framework", "date": "Nov 2026" },
+    { "message": "built the LangGraph agent of Sama Kër Immobilier, with human approval", "date": "Nov 2026" },
+    { "message": "tech lead on a RAG assistant for the Senegalese Labour Code", "date": "Oct 2026" },
+    { "message": "init: full-stack development at Université Alioune Diop de Bambey", "date": "" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "LangGraph", "icon": "langgraph" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Neo4j", "icon": "neo4j" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "aws" },
+    { "name": "GH Actions", "icon": "githubactions" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "excludeLanguages": ["Jupyter Notebook"],
+  "projects": [
+    { "repo": "research-agent", "description": "Plans, searches the web and writes a sourced report. No framework.", "language": "Python", "tags": ["deepseek", "tavily", "postgresql"] },
+    { "repo": "legal-evidence-graph", "description": "Senegalese labour law answers, checked against evidence.", "language": "TypeScript", "tags": ["neo4j", "bm25", "llm"] },
+    { "repo": "sama-ker-immobilier", "description": "Agent for rental requests: every email and visit is human-approved.", "language": "Python", "tags": ["langgraph", "mcp", "gemini"] },
+    { "repo": "p1ia_groupe-2_llm-projet", "description": "RAG assistant on the Senegalese Labour Code, with cited articles.", "language": "Python", "tags": ["rag", "chromadb", "groq"] }
+  ],
+  "links": [
+    { "name": "X", "icon": "x", "url": "https://x.com/Massambaaa" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/massamba0809" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/massamba-fall-sene-b88b3b241" },
+    { "name": "Portfolio", "icon": "portfolio", "url": "https://massamba-fall.vercel.app" }
+  ]
+}
